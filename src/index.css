@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-900;
+  }
+}
+
+.panel-card {
+  @apply bg-white rounded-xl border-2 border-primary/10 shadow-sm p-4;
+}
+
+.heading-orange {
+  @apply text-secondary font-bold text-xl uppercase tracking-wider;
+}
